@@ -1,0 +1,33 @@
+MIT License
+
+Copyright (c) 2026 VOLTIX contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Este projeto usa software de terceiros com licenças próprias. Consulte
+ATTRIBUTION.md para a lista completa. Em particular:
+
+- O firmware gerado pelo usuário incorpora o núcleo Arduino AVR (LGPL-2.1);
+  a distribuição de HEX compilados deve observar os termos da LGPL.
+- O `arduino-cli` (GPL-3.0) é executado como ferramenta externa e não é
+  distribuído junto com este código.
+- "Arduino" e os nomes de placas são marcas de seus titulares; o VOLTIX não
+  é afiliado, endossado ou patrocinado pela Arduino S.r.l.

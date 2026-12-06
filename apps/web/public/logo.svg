@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="VOLTIX">
+  <rect width="64" height="64" rx="14" fill="#101826"/>
+  <path d="M15 17h9l8 22 8-22h9L37 49h-8L15 17Z" fill="#f3f6ff"/>
+  <circle cx="16" cy="17" r="3" fill="#4f7cff"/>
+  <circle cx="48" cy="17" r="3" fill="#4f7cff"/>
+  <path d="M32 24l-4 8h5l-3 9 8-11h-5l4-6h-5Z" fill="#4f7cff"/>
+</svg>

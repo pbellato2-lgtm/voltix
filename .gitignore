@@ -1,0 +1,13 @@
+node_modules/
+dist/
+data/
+.tools/
+*.log
+.env
+.env.local
+coverage/
+.playwright/
+test-results/
+screenshots/
+apps/server/data/
+.tmp/
