@@ -86,6 +86,8 @@ O GIF abaixo foi capturado do app rodando. O firmware do exemplo escreve em `Ser
 
 Contadores da sessão: **TX 44 B · RX 21 B · descartados 18 B**. Os 18 bytes descartados são a mensagem de boot `VOLTIX-BT pronto\n`, enviada antes de o host parear — o módulo não tem para quem entregar. Isso também é comportamento real.
 
+![Painel Bluetooth completo — rádio, fiação, PIN, log de bytes e contadores](docs/media/bluetooth-panel.png)
+
 ### Bancada 3D
 
 ![Bancada 3D com HC-05 selecionado, inspetor e painel Bluetooth](docs/media/bench-3d.png)
